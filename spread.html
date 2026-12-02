@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Spread: Trunk Counts and Pine Shadows | Cryptid Woods Field Guide</title>
+  <meta name="description" content="Pages 22 and 23 of the Cryptid Woods Field Guide: trunk counts along the dirt path and where the pine shadows pool.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <p class="kicker">Field notes / pp. 22 and 23</p>
+    <h1 class="title">The <span class="accent">Spread</span></h1>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">Contents</a>
+      <a href="sighting-21.html">Sighting #21</a>
+      <a href="spread.html" aria-current="page">The Spread</a>
+      <a href="#trunks">Trunk counts</a>
+      <a href="#shadows">Pine shadows</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <p class="lede">
+    Left page: every trunk along the dirt path, tallied by hand. Right page: the
+    places where the pine shadows pool and stay put after the sun has moved on.
+    Read them together. They keep telling me the same thing.
+  </p>
+
+  <div class="spread">
+
+    <!-- LEFT PAGE: trunk counts -->
+    <section class="page page-left card" id="trunks" aria-labelledby="trunks-heading">
+      <h2 id="trunks-heading">Trunk counts</h2>
+      <p class="small">Tap + each time you pass a trunk. Counts are saved on this device.</p>
+
+      <ol class="trunks" id="trunk-list">
+        <li class="trunk" data-id="t1">
+          <div class="trunk-info">
+            <strong>Trunk 1</strong>
+            <span>Pine by the first gate. Bark like scales.</span>
+          </div>
+          <div class="tally">
+            <button type="button" class="btn minus" aria-label="Subtract one from trunk 1">&minus;</button>
+            <output class="count" aria-live="polite">0</output>
+            <button type="button" class="btn plus" aria-label="Add one to trunk 1">+</button>
+          </div>
+        </li>
+        <li class="trunk" data-id="t2">
+          <div class="trunk-info">
+            <strong>Trunk 2</strong>
+            <span>Double trunk, split like a wishbone.</span>
+          </div>
+          <div class="tally">
+            <button type="button" class="btn minus" aria-label="Subtract one from trunk 2">&minus;</button>
+            <output class="count" aria-live="polite">0</output>
+            <button type="button" class="btn plus" aria-label="Add one to trunk 2">+</button>
+          </div>
+        </li>
+        <li class="trunk" data-id="t3">
+          <div class="trunk-info">
+            <strong>Trunk 3</strong>
+            <span>Has a knot that looks like a face. Do not stare.</span>
+          </div>
+          <div class="tally">
+            <button type="button" class="btn minus" aria-label="Subtract one from trunk 3">&minus;</button>
+            <output class="count" aria-live="polite">0</output>
+            <button type="button" class="btn plus" aria-label="Add one to trunk 3">+</button>
+          </div>
+        </li>
+        <li class="trunk" data-id="t4">
+          <div class="trunk-info">
+            <strong>Trunk 4</strong>
+            <span>Three claw lines, roughly parallel, about waist high.</span>
+          </div>
+          <div class="tally">
+            <button type="button" class="btn minus" aria-label="Subtract one from trunk 4">&minus;</button>
+            <output class="count" aria-live="polite">0</output>
+            <button type="button" class="btn plus" aria-label="Add one to trunk 4">+</button>
+          </div>
+        </li>
+        <li class="trunk" data-id="t5">
+          <div class="trunk-info">
+            <strong>Trunk 5</strong>
+            <span>Leans toward the trestle. Always leans the same way.</span>
+          </div>
+          <div class="tally">
+            <button type="button" class="btn minus" aria-label="Subtract one from trunk 5">&minus;</button>
+            <output class="count" aria-live="polite">0</output>
+            <button type="button" class="btn plus" aria-label="Add one to trunk 5">+</button>
+          </div>
+        </li>
+        <li class="trunk" data-id="t6">
+          <div class="trunk-info">
+            <strong>Trunk 6</strong>
+            <span>Hollow at the base. Warm to the touch at dusk.</span>
+          </div>
+          <div class="tally">
+            <button type="button" class="btn minus" aria-label="Subtract one from trunk 6">&minus;</button>
+            <output class="count" aria-live="polite">0</output>
+            <button type="button" class="btn plus" aria-label="Add one to trunk 6">+</button>
+          </div>
+        </li>
+      </ol>
+
+      <div class="total-row">
+        <span>Total passes</span>
+        <output id="trunk-total" class="total">0</output>
+      </div>
+      <button type="button" id="reset-trunks" class="btn ghost">Clear all counts</button>
+    </section>
+
+    <!-- RIGHT PAGE: pine shadows -->
+    <section class="page page-right card" id="shadows" aria-labelledby="shadows-heading">
+      <h2 id="shadows-heading">Pine shadows</h2>
+      <p class="small">Tap a pool to read its note. The darkest pool is the one that stays longest.</p>
+
+      <figure class="ground">
+        <svg viewBox="0 0 400 260" role="group" aria-label="Map of shadow pools along the path">
+          <rect width="400" height="260" fill="#0a0716"/>
+          <!-- dirt path -->
+          <path d="M-10 230 C 80 190, 150 200, 220 150 S 340 90, 410 60" fill="none" stroke="#3b2a3d" stroke-width="26" stroke-linecap="round"/>
+          <path d="M-10 230 C 80 190, 150 200, 220 150 S 340 90, 410 60" fill="none" stroke="#5a3f4f" stroke-width="2" stroke-dasharray="6 8"/>
+          <!-- pine trunks -->
+          <g fill="#0f2a22" stroke="#00f0ff" stroke-width="0.6" stroke-opacity="0.4">
+            <rect x="60" y="60" width="8" height="60"/>
+            <rect x="140" y="40" width="8" height="70"/>
+            <rect x="250" y="70" width="8" height="60"/>
+            <rect x="330" y="20" width="8" height="70"/>
+          </g>
+          <!-- shadow pools -->
+          <g class="pool" data-pool="a" tabindex="0" role="button" aria-label="Shadow pool A">
+            <ellipse cx="90" cy="150" rx="46" ry="16" fill="#000" opacity="0.75"/>
+          </g>
+          <g class="pool" data-pool="b" tabindex="0" role="button" aria-label="Shadow pool B">
+            <ellipse cx="190" cy="92" rx="34" ry="12" fill="#000" opacity="0.85"/>
+          </g>
+          <g class="pool" data-pool="c" tabindex="0" role="button" aria-label="Shadow pool C">
+            <ellipse cx="300" cy="160" rx="58" ry="20" fill="#000" opacity="0.9"/>
+          </g>
+          <g class="pool" data-pool="d" tabindex="0" role="button" aria-label="Shadow pool D">
+            <ellipse cx="365" cy="110" rx="24" ry="9" fill="#000" opacity="0.65"/>
+          </g>
+          <!-- glow markers -->
+          <g fill="#ff2bd6">
+            <circle cx="90" cy="150" r="2"/>
+            <circle cx="190" cy="92" r="2"/>
+            <circle cx="300" cy="160" r="2"/>
+            <circle cx="365" cy="110" r="2"/>
+          </g>
+          <text x="12" y="250" font-family="IBM Plex Mono, monospace" font-size="10" fill="#00f0ff">pools A to D / not to scale</text>
+        </svg>
+      </figure>
+
+      <div class="pool-note" id="pool-note" aria-live="polite">
+        <strong id="pool-title">Pick a pool</strong>
+        <p id="pool-text">Nothing selected yet. The shadows are patient.</p>
+      </div>
+
+      <ul class="pool-list">
+        <li><button type="button" class="pool-pick" data-pool="a">Pool A: under the first gate pine</button></li>
+        <li><button type="button" class="pool-pick" data-pool="b">Pool B: between trunks 2 and 3</button></li>
+        <li><button type="button" class="pool-pick" data-pool="c">Pool C: the deep one by the trestle</button></li>
+        <li><button type="button" class="pool-pick" data-pool="d">Pool D: the small one by the bench</button></li>
+      </ul>
+    </section>
+
+  </div>
+
+  <section class="card cross-ref">
+    <h2>Cross-reference</h2>
+    <p>
+      The trunk counts and the pine shadows are tied to <a href="sighting-21.html">sighting #21</a>.
+      Pool C sits right under the crowns I drew from below. Trunk 5 leans toward it.
+      I have not yet worked out whether that is a coincidence.
+    </p>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Drawn, counted, and bound by Amy from her workshop on the beach.</p>
+    <p><a href="https://amys.town" target="_blank" rel="noopener">amys.town</a> &middot; Static on the Pier on B-Side Radio</p>
+  </div>
+</footer>
+
+<script src="js/spread.js"></script>
+</body>
+</html>
